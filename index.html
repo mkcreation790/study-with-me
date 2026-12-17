@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study With Me — Anna University Student App</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
+  body { background:#0f172a; color:#e2e8f0; }
+  header { background:linear-gradient(135deg,#4f46e5,#06b6d4); padding:28px 20px; text-align:center; }
+  header h1 { font-size:34px; }
+  header p { margin-top:6px; opacity:.92; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:14px; background:#1e293b; position:sticky; top:0; }
+  nav a { color:#e2e8f0; text-decoration:none; background:#334155; padding:8px 14px; border-radius:999px; font-size:14px; }
+  main { max-width:1000px; margin:0 auto; padding:24px 16px 48px; }
+  h2 { margin:28px 0 14px; font-size:22px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+  .card { background:#1e293b; border:1px solid #334155; border-radius:16px; padding:18px; }
+  .card .icon { font-size:30px; }
+  .card h3 { margin:10px 0 6px; font-size:17px; }
+  .card p { font-size:14px; color:#94a3b8; line-height:1.5; }
+  .tag { display:inline-block; margin-top:10px; font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; background:#164e63; color:#67e8f9; }
+  .tag.soon { background:#3b2f0b; color:#fcd34d; }
+  .notice { background:#1e293b; border-left:4px solid #06b6d4; border-radius:10px; padding:14px 16px; font-size:14px; }
+  footer { text-align:center; padding:22px; color:#64748b; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 Study With Me</h1>
+  <p>Anna University syllabus, notes, question papers &amp; notices — one app for students, staff and the Principal.</p>
+</header>
+<nav>
+  <a href="#syllabus">Syllabus</a>
+  <a href="#notes">Notes &amp; Homework</a>
+  <a href="#papers">Question Papers</a>
+  <a href="#ai">Smart AI</a>
+  <a href="#timetable">Timetable</a>
+  <a href="#notices">Notices</a>
+  <a href="#principal">Principal</a>
+</nav>
+<main>
+  <h2>Who is using the app?</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🎓</div><h3>Student</h3>
+      <p>View the syllabus, download notes and homework, get semester question papers, check the timetable and notices.</p>
+      <span class="tag">PHASE 1</span></div>
+    <div class="card"><div class="icon">👩‍🏫</div><h3>Staff</h3>
+      <p>Post homework and notes for students to download, upload question papers, and publish event notices.</p>
+      <span class="tag soon">LOGIN IN PHASE 2</span></div>
+    <div class="card"><div class="icon">🏛️</div><h3>Principal</h3>
+      <p>A separate secured page where only the Principal can post official information and commands.</p>
+      <span class="tag soon">SECURED LOGIN IN PHASE 2</span></div>
+  </div>
+  <h2 id="syllabus">📖 Syllabus</h2>
+  <div class="grid">
+    <div class="card"><h3>Semester-wise subjects</h3><p>Anna University subjects organised semester by semester. Subject list will be added next.</p><span class="tag">COMING NEXT</span></div>
+  </div>
+  <h2 id="notes">📝 Notes &amp; Homework</h2>
+  <div class="grid">
+    <div class="card"><h3>Staff posts</h3><p>Homework and notes posted by staff will appear here for students to download.</p><span class="tag soon">UPLOAD IN PHASE 2</span></div>
+  </div>
+  <h2 id="papers">🗂️ Question Papers</h2>
+  <div class="grid">
+    <div class="card"><h3>Semester question papers</h3><p>Previous semester question papers uploaded by students and staff will be listed here.</p><span class="tag soon">UPLOAD IN PHASE 2</span></div>
+  </div>
+  <h2 id="ai">🤖 Smart AI</h2>
+  <div class="grid">
+    <div class="card"><h3>Ask subject doubts</h3><p>Ask a doubt and get easy notes explained simply.</p><span class="tag soon">PHASE 3</span></div>
+  </div>
+  <h2 id="timetable">🕐 Timetable</h2>
+  <div class="grid">
+    <div class="card"><h3>Class timetable</h3><p>Daily class timetable will be shown here.</p><span class="tag">COMING NEXT</span></div>
+  </div>
+  <h2 id="notices">📢 College Notices</h2>
+  <div class="notice"><b>Welcome to Study With Me</b><br>College event notices will appear here.</div>
+  <h2 id="principal">🔐 Principal Page</h2>
+  <div class="grid">
+    <div class="card"><h3>Secured area</h3><p>Only the Principal can log in here to post official information and commands. Real login security is added in Phase 2.</p><span class="tag soon">PHASE 2</span></div>
+  </div>
+</main>
+<footer>Study With Me · Built with MK Creation · Phase 1</footer>
+</body>
+</html>
